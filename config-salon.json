@@ -1,0 +1,40 @@
+{
+    "store_name": "Salon Cantik",
+    "tagline": "Perawatan Kecantikan & Rambut Profesional",
+    "meta_description": "Salon kecantikan terbaik di Tulungagung. Haircut, coloring, facial, dan perawatan tubuh.",
+    "keywords": "salon, kecantikan, haircut, facial, tulungagung",
+    "emoji": "💇‍♀️",
+    "primary_color": "#ec4899",
+    "secondary_color": "#f43f5e",
+    "wa_number": "6281234567890",
+    "wa_message": "Halo, mau tanya layanan salon",
+    "open_hours": "Senin - Sabtu: 09.00 - 20.00",
+    "address": "Jl. Merdeka No. 45, Tulungagung",
+    "phone": "0812-3456-7890",
+    "email": "saloncantik@gmail.com",
+    "about_text": "Salon Cantik hadir sejak 2015 melayani kebutuhan kecantikan wanita Tulungagung. Dengan produk berkualitas dan terapis berpengalaman, kami pastikan Anda tampil cantik dan percaya diri.",
+    "about_emoji": "💇‍♀️",
+    "stats": [
+        {"value": "10+", "label": "Tahun Pengalaman", "color": "pink"},
+        {"value": "3000+", "label": "Pelanggan Setia", "color": "purple"},
+        {"value": "20+", "label": "Layanan", "color": "rose"},
+        {"value": "100%", "label": "Produk Original", "color": "fuchsia"}
+    ],
+    "services": [
+        {"icon": "💇‍♀️", "name": "Haircut & Styling", "desc": "Potong rambut, blow, catok, dan styling sesuai bentuk wajah"},
+        {"icon": "🎨", "name": "Coloring", "desc": "Pewarnaan rambut dengan produk premium, highlight, balayage"},
+        {"icon": "🧖‍♀️", "name": "Facial & Skincare", "desc": "Perawatan wajah, facial, chemical peel, dan perawatan kulit"},
+        {"icon": "💅", "name": "Manicure & Pedicure", "desc": "Perawatan kuku, nail art, dan spa tangan & kaki"},
+        {"icon": "💆‍♀️", "name": "Massage & Spa", "desc": "Pijat relaksasi, body scrub, dan perawatan tubuh"},
+        {"icon": "👰", "name": "Makeup & Bridal", "desc": "Makeup wisuda, pengantin, dan acara spesial"}
+    ],
+    "gallery": ["💇‍♀️", "🎨", "🧖‍♀️", "💅", "💆‍♀️", "👰", "💄", "✨"],
+    "reviews": [
+        {"stars": 5, "name": "Dewi A.", "text": "Hasil potong rambutnya selalu memuaskan! Teknisi ramah dan profesional."},
+        {"stars": 5, "name": "Rina M.", "text": "Facial di sini bikin wajah glowing. Harga juga terjangkau."},
+        {"stars": 5, "name": "Lestari W.", "text": "Makeup pengantinnya cantik banget, tahan seharian. Recommended!"}
+    ],
+    "maps_embed_id": "!1m18!1m12!1m3!1d3949.0!2d111.9!3d-8.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOMKwMDAnMDAuMCJTIDExMcKwNTQnMDAuMCJF!5e0!3m2!1sid!2sid!4v1234567890",
+    "cta_text": "Booking sekarang dan dapatkan diskon 10% untuk kunjungan pertama!",
+    "year": 2026
+}

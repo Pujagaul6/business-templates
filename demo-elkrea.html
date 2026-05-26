@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElKrea Solusi — Solusi Kelistrikan & Mekanikal Terpercaya</title>
+    <meta name="description" content="ElKrea Solusi - Jasa instalasi listrik, mekanikal, automasi, repair, maintenance di Tulungagung. Konsultasi gratis.">
+    <meta name="keywords" content="instalasi listrik, mekanikal, automasi, service, repair, maintenance, tulungagung, boyolangu, electrical, saving energi">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%); }
+        .fade-in { animation: fadeIn 0.6s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .wa-float { position: fixed; bottom: 20px; right: 20px; z-index: 999; animation: bounce 2s infinite; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl">⚡</span>
+                <span class="font-bold text-lg text-gray-800">ElKrea Solusi</span>
+            </div>
+            <div class="hidden md:flex gap-6 text-sm text-gray-600">
+                <a href="#tentang" class="hover:text-gray-900">Tentang</a>
+                <a href="#layanan" class="hover:text-gray-900">Layanan</a>
+                <a href="#galeri" class="hover:text-gray-900">Galeri</a>
+                <a href="#kontak" class="hover:text-gray-900">Kontak</a>
+            </div>
+            <a href="https://wa.me/6281325199470?text=Halo ElKrea Solusi, saya mau konsultasi" target="_blank"
+               class="bg-green-500 text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-green-600 transition">
+                📱 WhatsApp
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-gradient text-white pt-24 pb-16 px-4">
+        <div class="max-w-6xl mx-auto text-center fade-in">
+            <div class="text-6xl mb-4">⚡</div>
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4">ElKrea Solusi</h1>
+            <p class="text-xl md:text-2xl opacity-90 mb-2">Solusi Kelistrikan & Mekanikal Terpercaya</p>
+            <p class="text-lg opacity-75 mb-8">{{ hero_description }}</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/6281325199470?text=Halo ElKrea Solusi, saya mau konsultasi" target="_blank"
+                   class="bg-white text-gray-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-lg">
+                    📞 Hubungi Kami
+                </a>
+                <a href="#lokasi"
+                   class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-gray-800 transition">
+                    📍 Lokasi Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Bar -->
+    <section class="bg-white py-6 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+            <div class="flex flex-col items-center gap-2">
+                <span class="text-3xl">⏰</span>
+                <div>
+                    <div class="font-semibold text-gray-800">Jam Buka</div>
+                    <div class="text-sm text-gray-500">Senin - Sabtu: 08.00 - 17.00</div>
+                </div>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <span class="text-3xl">📍</span>
+                <div>
+                    <div class="font-semibold text-gray-800">Alamat</div>
+                    <div class="text-sm text-gray-500">Perum Gayatri 2, Blk. G No.18, Boyolangu, Kec. Boyolangu, Kabupaten Tulungagung, Jawa Timur 66235</div>
+                </div>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <span class="text-3xl">📱</span>
+                <div>
+                    <div class="font-semibold text-gray-800">Telepon</div>
+                    <div class="text-sm text-gray-500">0813-2519-9470</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="py-16 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Tentang Kami</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">ElKrea Solusi adalah penyedia jasa teknik listrik dan mekanikal terpercaya di Tulungagung. Kami melayani instalasi, maintenance, repair, dan konsultasi untuk kebutuhan electrical, mechanical, automation, dan saving energi. Didukung oleh tim teknisi berpengalaman, kami berkomitmen memberikan solusi terbaik untuk kebutuhan teknis Anda.</p>
+                <div class="grid grid-cols-2 gap-4">
+                    
+                    <div class="bg-amber-50 p-4 rounded-xl text-center">
+                        <div class="text-2xl font-bold text-amber-600">10+</div>
+                        <div class="text-sm text-gray-500">Tahun Pengalaman</div>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-xl text-center">
+                        <div class="text-2xl font-bold text-orange-600">500+</div>
+                        <div class="text-sm text-gray-500">Proyek Selesai</div>
+                    </div>
+                    <div class="bg-yellow-50 p-4 rounded-xl text-center">
+                        <div class="text-2xl font-bold text-yellow-600">100%</div>
+                        <div class="text-sm text-gray-500">Garansi Kerja</div>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-xl text-center">
+                        <div class="text-2xl font-bold text-red-600">24/7</div>
+                        <div class="text-sm text-gray-500">Layanan Darurat</div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-200 rounded-2xl h-80 flex items-center justify-center">
+                <span class="text-6xl">🔧</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="layanan" class="py-16 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 text-center mb-12">Layanan Kami</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition fade-in">
+                    <div class="text-4xl mb-4">{{ service.icon }}</div>
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">{{ service.name }}</h3>
+                    <p class="text-gray-500 text-sm">{{ service.desc }}</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 text-center mb-12">Galeri</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                
+                <div class="bg-gray-200 rounded-xl aspect-square flex items-center justify-center text-4xl hover:scale-105 transition cursor-pointer">
+                    {{ photo }}
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 text-center mb-12">Apa Kata Mereka</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="bg-gray-50 rounded-2xl p-6 fade-in">
+                    <div class="flex gap-1 mb-3">
+                        ⭐
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">"{{ review.text }}"</p>
+                    <div class="font-semibold text-gray-800">{{ review.name }}</div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Lokasi / Maps -->
+    <section id="lokasi" class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 text-center mb-12">Lokasi Kami</h2>
+            <div class="rounded-2xl overflow-hidden shadow-lg">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.0!2d111.9!3d-8.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78e37074068555:0xf7eb12ce5af7c54!2sElKrea+Solusi!5e0!3m2!1sid!2sid!4v1234567890"
+                    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak / CTA -->
+    <section id="kontak" class="hero-gradient text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Hubungi Kami Sekarang</h2>
+            <p class="text-lg opacity-90 mb-8">Butuh konsultasi teknis? Hubungi kami sekarang untuk solusi terbaik!</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/6281325199470?text=Halo ElKrea Solusi, saya mau konsultasi" target="_blank"
+                   class="bg-green-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-green-600 transition shadow-lg">
+                    💬 Chat WhatsApp
+                </a>
+                <a href="tel:0813-2519-9470"
+                   class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-gray-800 transition">
+                    📞 Telepon Langsung
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8 px-4 text-center text-sm">
+        <div class="font-semibold text-white mb-2">ElKrea Solusi</div>
+        <div>Perum Gayatri 2, Blk. G No.18, Boyolangu, Kec. Boyolangu, Kabupaten Tulungagung, Jawa Timur 66235</div>
+        <div class="mt-2">0813-2519-9470 | zetapowerengineer@gmail.com</div>
+        <div class="mt-4 opacity-50">&copy; 2026 ElKrea Solusi. All rights reserved.</div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/6281325199470?text=Halo ElKrea Solusi, saya mau konsultasi" target="_blank" class="wa-float">
+        <div class="bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg text-3xl hover:bg-green-600">
+            💬
+        </div>
+    </a>
+</body>
+</html>
